@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="TS3-Z4R">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121417"/><stop offset="1" stop-color="#0d0f11"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0"/><stop offset="0.5" stop-color="#d4af37" stop-opacity="0.8"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="200" fill="url(#bg)"/>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <rect x="64" y="58" width="6" height="6" fill="#d4af37"/>
+    <text x="82" y="66" font-size="11" letter-spacing="4" fill="#6e7681">SYSTEMS · SECURITY · CRAFT</text>
+    <text x="1136" y="66" text-anchor="end" font-size="11" letter-spacing="2" fill="#6e7681">SYSTEMS DEVELOPER</text>
+
+    <text x="64" y="126" font-size="54" font-weight="600" letter-spacing="6" fill="#e8e6e1">TS3-Z4R</text>
+    <rect x="64" y="146" width="280" height="1" fill="#262a30"/>
+    <rect x="64" y="146" width="60" height="1" fill="url(#scan)" opacity="0.8">
+      <animate attributeName="x" values="64;284;64" dur="9s" repeatCount="indefinite"/>
+    </rect>
+    <text x="64" y="172" font-size="13" fill="#9aa0a6">microkernel systems · x86_64 · UEFI</text>
+
+    <circle cx="1000" cy="168" r="3" fill="#8a9a5b">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1136" y="172" text-anchor="end" font-size="12" fill="#9aa0a6">online · building</text>
+  </g>
+
+  <rect x="0" y="198" width="1200" height="1" fill="#23262b"/>
+  <rect x="-160" y="198" width="160" height="1" fill="url(#scan)" opacity="0.6">
+    <animate attributeName="x" from="-160" to="1200" dur="10s" repeatCount="indefinite"/>
+  </rect>
+</svg>

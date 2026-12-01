@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="languages i think in">
+  <defs>
+    <linearGradient id="spine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0"/><stop offset="0.5" stop-color="#d4af37" stop-opacity="0.8"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="468" rx="10" fill="#121417" stroke="#262a30" stroke-width="1"/>
+  <rect x="24" y="28" width="6" height="6" fill="#d4af37"/>
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <text x="40" y="36" font-size="11" letter-spacing="3" fill="#6e7681">FIVE WAYS TO TALK TO A MACHINE</text>
+    <text x="1160" y="36" text-anchor="end" font-size="11" letter-spacing="2" fill="#6e7681">annotated, not certified</text>
+  </g>
+
+  <line x1="88" y1="64" x2="88" y2="438" stroke="#262a30" stroke-width="1"/>
+  <rect x="87" y="64" width="1.5" height="60" fill="url(#spine)">
+    <animate attributeName="y" values="64;378;64" dur="12s" repeatCount="indefinite"/>
+  </rect>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <!-- 01 · C -->
+    <circle cx="88" cy="100" r="17" fill="#121417" stroke="#262a30"/>
+    <g transform="translate(88,100)" stroke="#8a9a5b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.04;0.08;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <path pathLength="1" d="M6 -8 A10 10 0 1 0 6 8"/>
+    </g>
+    <line x1="132" y1="134" x2="1160" y2="134" stroke="#1c2126" stroke-width="1"/>
+    <line x1="132" y1="134" x2="1160" y2="134" stroke="#39421a" stroke-width="1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.05;0.10;0.93;1" dur="30s" repeatCount="indefinite"/>
+    </line>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.03;0.055;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <text x="132" y="84" font-size="10" letter-spacing="2" fill="#6e7681">01</text>
+      <text x="132" y="108" font-size="24" fill="#e8e6e1">C</text>
+      <text x="400" y="108" font-size="14" fill="#9aa0a6">mother tongue. kernels, drivers, bare metal.</text>
+    </g>
+
+    <!-- 02 · C++ -->
+    <circle cx="88" cy="176" r="17" fill="#121417" stroke="#262a30"/>
+    <g transform="translate(88,176)" stroke="#8a9a5b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.10;0.14;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <path pathLength="1" d="M2 -7 A8 8 0 1 0 2 7"/>
+      <path pathLength="1" d="M6 -6 h6 M9 -9 v6 M6 6 h6 M9 3 v6"/>
+    </g>
+    <line x1="132" y1="210" x2="1160" y2="210" stroke="#1c2126" stroke-width="1"/>
+    <line x1="132" y1="210" x2="1160" y2="210" stroke="#39421a" stroke-width="1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.11;0.16;0.93;1" dur="30s" repeatCount="indefinite"/>
+    </line>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.09;0.115;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <text x="132" y="160" font-size="10" letter-spacing="2" fill="#6e7681">02</text>
+      <text x="132" y="184" font-size="24" fill="#e8e6e1">C++</text>
+      <text x="400" y="184" font-size="14" fill="#9aa0a6">C that grew up: objects, RAII, templates.</text>
+    </g>
+
+    <!-- 03 · C# -->
+    <circle cx="88" cy="252" r="17" fill="#121417" stroke="#262a30"/>
+    <g transform="translate(88,252)" stroke="#d4af37" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.16;0.20;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <path pathLength="1" d="M-4 -9 V9 M4 -9 V9 M-9 -4 H9 M-9 4 H9"/>
+    </g>
+    <line x1="132" y1="286" x2="1160" y2="286" stroke="#1c2126" stroke-width="1"/>
+    <line x1="132" y1="286" x2="1160" y2="286" stroke="#39421a" stroke-width="1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.17;0.22;0.93;1" dur="30s" repeatCount="indefinite"/>
+    </line>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.15;0.175;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <text x="132" y="236" font-size="10" letter-spacing="2" fill="#6e7681">03</text>
+      <text x="132" y="260" font-size="24" fill="#e8e6e1">C#</text>
+      <text x="400" y="260" font-size="14" fill="#9aa0a6">where my games live.</text>
+    </g>
+
+    <!-- 04 · Python -->
+    <circle cx="88" cy="328" r="17" fill="#121417" stroke="#262a30"/>
+    <g transform="translate(88,328)" stroke="#d4af37" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.22;0.26;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <path pathLength="1" d="M-8 -2 a6 6 0 0 1 12 0 M-4 2 a6 6 0 0 0 12 0"/>
+    </g>
+    <line x1="132" y1="362" x2="1160" y2="362" stroke="#1c2126" stroke-width="1"/>
+    <line x1="132" y1="362" x2="1160" y2="362" stroke="#39421a" stroke-width="1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.23;0.28;0.93;1" dur="30s" repeatCount="indefinite"/>
+    </line>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.21;0.235;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <text x="132" y="312" font-size="10" letter-spacing="2" fill="#6e7681">04</text>
+      <text x="132" y="336" font-size="24" fill="#e8e6e1">Python</text>
+      <text x="400" y="336" font-size="14" fill="#9aa0a6">glue, scripts, ideas at 3 a.m.</text>
+    </g>
+
+    <!-- 05 · NASM -->
+    <circle cx="88" cy="404" r="17" fill="#121417" stroke="#262a30"/>
+    <g transform="translate(88,404)" stroke="#8a9a5b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.28;0.32;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <path pathLength="1" d="M-6 -8 h-4 v16 h4 M6 -8 h4 v16 h-4 M-2 0 h4"/>
+    </g>
+    <line x1="132" y1="438" x2="1160" y2="438" stroke="#1c2126" stroke-width="1"/>
+    <line x1="132" y1="438" x2="1160" y2="438" stroke="#39421a" stroke-width="1" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+      <animate attributeName="stroke-dashoffset" values="1;1;0;0;1" keyTimes="0;0.29;0.34;0.93;1" dur="30s" repeatCount="indefinite"/>
+    </line>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.27;0.295;0.93;1" dur="30s" repeatCount="indefinite"/>
+      <text x="132" y="388" font-size="10" letter-spacing="2" fill="#6e7681">05</text>
+      <text x="132" y="412" font-size="24" fill="#e8e6e1">NASM</text>
+      <text x="400" y="412" font-size="14" fill="#9aa0a6">x86_64. the machine talks back.</text>
+    </g>
+  </g>
+</svg>

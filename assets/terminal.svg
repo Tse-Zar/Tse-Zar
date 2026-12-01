@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="terminal">
+  <rect x="1" y="1" width="1198" height="378" rx="10" fill="#121417" stroke="#262a30" stroke-width="1"/>
+  <line x1="1" y1="40" x2="1199" y2="40" stroke="#262a30" stroke-width="1"/>
+  <rect x="24" y="17" width="6" height="6" fill="#d4af37"/>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <text x="40" y="25" font-size="12" letter-spacing="1" fill="#6e7681">ts3-z4r@github: ~</text>
+    <circle cx="1120" cy="21" r="3" fill="#8a9a5b">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1132" y="25" font-size="11" fill="#6e7681">live</text>
+
+    <g font-size="15">
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.025;0.040;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="32" y="76"><tspan fill="#d4af37">❯</tspan><tspan x="54" fill="#d7dae0">whoami</tspan></text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.050;0.065;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="54" y="100" fill="#9aa0a6">ts3-z4r — software developer: systems, apps, games</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.090;0.105;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="32" y="136"><tspan fill="#d4af37">❯</tspan><tspan x="54" fill="#d7dae0">cat mission.txt</tspan></text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.115;0.130;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="54" y="160" fill="#9aa0a6"><tspan fill="#d4af37">TRS</tspan> — microkernel OS for x86_64 · capability-based IPC · UEFI</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.155;0.170;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="32" y="196"><tspan fill="#d4af37">❯</tspan><tspan x="54" fill="#d7dae0">ls ~/work</tspan></text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.180;0.195;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="54" y="220" fill="#9aa0a6" xml:space="preserve"><tspan fill="#d4af37">trs/</tspan>  games/  apps/  tools/</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.220;0.235;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="32" y="256"><tspan fill="#d4af37">❯</tspan><tspan x="54" fill="#d7dae0">cat principles.txt</tspan></text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.245;0.260;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="54" y="280" fill="#9aa0a6">security<tspan fill="#8a9a5b"> ▸ </tspan>speed<tspan fill="#8a9a5b"> ▸ </tspan>comfort<tspan fill="#8a9a5b"> ▸ </tspan>clarity<tspan fill="#8a9a5b"> ▸ </tspan>customization</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.290;0.305;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="32" y="316"><tspan fill="#d4af37">❯</tspan><tspan x="54" fill="#d7dae0">status</tspan></text>
+        <text x="150" y="316" fill="#9aa0a6">▸ online · building · open to collaboration</text>
+      </g>
+
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.330;0.345;0.94;1" dur="26s" repeatCount="indefinite"/>
+        <text x="32" y="346" fill="#d4af37">❯</text>
+        <rect x="54" y="334" width="8" height="15" fill="#d4af37">
+          <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+</svg>

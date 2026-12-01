@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-label="">
+  <defs>
+    <linearGradient id="mg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000"/><stop offset="0.2" stop-color="#fff"/><stop offset="0.8" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="fm"><rect width="1200" height="100" fill="url(#mg)"/></mask>
+
+    <g id="cg" font-family="'JetBrains Mono',Consolas,monospace" font-size="13">
+      <text y="0" fill="#6b7280">7</text><text y="15" fill="#4b5563">ｱ</text><text y="30" fill="#374151">0</text><text y="45" fill="#2b323b">ｷ</text><text y="60" fill="#232930">3</text><text y="75" fill="#1c2126">ｽ</text>
+    </g>
+    <g id="co" font-family="'JetBrains Mono',Consolas,monospace" font-size="13">
+      <text y="0" fill="#8a9a5b">ｳ</text><text y="15" fill="#66743f">1</text><text y="30" fill="#525c33">ｴ</text><text y="45" fill="#3f4728">5</text><text y="60" fill="#313720">ｶ</text><text y="75" fill="#262b19">0</text>
+    </g>
+    <g id="cd" font-family="'JetBrains Mono',Consolas,monospace" font-size="13">
+      <text y="0" fill="#d4af37">0</text><text y="15" fill="#a08428">ﾗ</text><text y="30" fill="#7a6520">3</text><text y="45" fill="#5c4c19">ﾘ</text><text y="60" fill="#453a14">1</text><text y="75" fill="#332c10">ﾙ</text>
+    </g>
+  </defs>
+
+  <rect width="1200" height="100" fill="#0c0e10"/>
+
+  <g mask="url(#fm)">
+    <g opacity="0.45"><animateTransform attributeName="transform" type="translate" from="30 -90" to="30 110" dur="19s" begin="-4s" repeatCount="indefinite"/><use href="#cg"/></g>
+    <g opacity="0.5"><animateTransform attributeName="transform" type="translate" from="130 -90" to="130 110" dur="23s" begin="-11s" repeatCount="indefinite"/><use href="#co"/></g>
+    <g opacity="0.4"><animateTransform attributeName="transform" type="translate" from="230 -90" to="230 110" dur="17s" begin="-7s" repeatCount="indefinite"/><use href="#cg"/></g>
+    <g opacity="0.55"><animateTransform attributeName="transform" type="translate" from="330 -90" to="330 110" dur="21s" begin="-15s" repeatCount="indefinite"/><use href="#cd"/></g>
+    <g opacity="0.38"><animateTransform attributeName="transform" type="translate" from="430 -90" to="430 110" dur="25s" begin="-2s" repeatCount="indefinite"/><use href="#cg"/></g>
+    <g opacity="0.5"><animateTransform attributeName="transform" type="translate" from="530 -90" to="530 110" dur="18s" begin="-9s" repeatCount="indefinite"/><use href="#co"/></g>
+    <g opacity="0.42"><animateTransform attributeName="transform" type="translate" from="630 -90" to="630 110" dur="22s" begin="-13s" repeatCount="indefinite"/><use href="#cg"/></g>
+    <g opacity="0.48"><animateTransform attributeName="transform" type="translate" from="730 -90" to="730 110" dur="16s" begin="-5s" repeatCount="indefinite"/><use href="#co"/></g>
+    <g opacity="0.4"><animateTransform attributeName="transform" type="translate" from="830 -90" to="830 110" dur="24s" begin="-18s" repeatCount="indefinite"/><use href="#cg"/></g>
+    <g opacity="0.55"><animateTransform attributeName="transform" type="translate" from="930 -90" to="930 110" dur="20s" begin="-3s" repeatCount="indefinite"/><use href="#cd"/></g>
+    <g opacity="0.44"><animateTransform attributeName="transform" type="translate" from="1030 -90" to="1030 110" dur="18s" begin="-12s" repeatCount="indefinite"/><use href="#cg"/></g>
+    <g opacity="0.5"><animateTransform attributeName="transform" type="translate" from="1130 -90" to="1130 110" dur="23s" begin="-8s" repeatCount="indefinite"/><use href="#co"/></g>
+  </g>
+
+  <rect width="1200" height="1" fill="#1c2126"/>
+  <rect y="99" width="1200" height="1" fill="#1c2126"/>
+</svg>

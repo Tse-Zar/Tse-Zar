@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-label="no fate but what we make">
+  <defs>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0"/><stop offset="0.5" stop-color="#d4af37" stop-opacity="0.7"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="80" fill="#0c0e10"/>
+  <rect width="1200" height="1" fill="#23262b"/>
+  <rect x="-160" y="0" width="160" height="1" fill="url(#scan)" opacity="0.5">
+    <animate attributeName="x" from="-160" to="1200" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" text-anchor="middle">
+    <text x="600" y="40" font-size="13" letter-spacing="2" fill="#9aa0a6">no fate but what we <tspan fill="#d4af37">make</tspan></text>
+    <text x="600" y="62" font-size="10" letter-spacing="2" fill="#6e7681">© 2026 · TS3-Z4R · unit 101</text>
+  </g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="cyber-cat unit 101">
+  <defs>
+    <clipPath id="head">
+      <path d="M100 90 L120 40 L150 78 H210 L240 40 L260 90 Q272 132 244 160 Q214 184 180 184 Q146 184 116 160 Q88 132 100 90 Z"/>
+    </clipPath>
+    <filter id="reye" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="rscan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3b30" stop-opacity="0"/><stop offset="0.5" stop-color="#ff3b30" stop-opacity="0.75"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="258" rx="10" fill="#121417" stroke="#262a30" stroke-width="1"/>
+  <line x1="1" y1="44" x2="1199" y2="44" stroke="#262a30" stroke-width="1"/>
+  <rect x="24" y="21" width="6" height="6" fill="#d4af37"/>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <text x="40" y="29" font-size="11" letter-spacing="3" fill="#6e7681">UNIT 101</text>
+    <text x="1168" y="29" text-anchor="end" font-size="11" letter-spacing="2" fill="#6e7681">cyberdyne systems</text>
+  </g>
+
+  <path d="M40 84V64H60M300 64H320V84M320 216V236H300M60 236H40V216" stroke="#3a3f46" stroke-width="1.5" fill="none"/>
+
+  <g transform="translate(0,40)">
+    <g stroke="#9aa0a6" stroke-width="2" fill="none" stroke-linejoin="round">
+      <path d="M100 90 L120 40 L150 78 H210 L240 40 L260 90 Q272 132 244 160 Q214 184 180 184 Q146 184 116 160 Q88 132 100 90 Z"/>
+      <path d="M180 144 q-6 8 -14 6 M180 144 q6 8 14 6" stroke-width="1.5"/>
+    </g>
+    <g stroke="#d4af37" stroke-width="1.5" opacity="0.5" fill="none">
+      <path d="M112 130 L72 124 M112 140 L74 144 M248 130 L288 124 M248 140 L286 144"/>
+    </g>
+    <circle cx="150" cy="120" r="6" fill="#8a9a5b">
+      <animate attributeName="opacity" values="1;1;0.1;1" keyTimes="0;0.9;0.93;1" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="210" cy="120" r="6" fill="#ff3b30" filter="url(#reye)">
+      <animate attributeName="opacity" values="1;0.55;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="210" cy="120" r="9" fill="none" stroke="#ff3b30" opacity="0.4">
+      <animate attributeName="r" values="8;14;8" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M176 138 h8 l-4 6 z" fill="#d4af37"/>
+    <g clip-path="url(#head)">
+      <rect x="88" y="46" width="184" height="2" fill="url(#rscan)" opacity="0.55">
+        <animate attributeName="y" values="46;182;46" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <line x1="340" y1="64" x2="340" y2="236" stroke="#262a30" stroke-width="1"/>
+  <line x1="760" y1="64" x2="760" y2="236" stroke="#262a30" stroke-width="1"/>
+
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+    <text x="372" y="92" font-size="10" letter-spacing="3" fill="#6e7681">UNIT</text>
+    <text x="520" y="92" font-size="15" fill="#e8e6e1">cyber-cat</text>
+    <text x="372" y="128" font-size="10" letter-spacing="3" fill="#6e7681">MODEL</text>
+    <text x="520" y="128" font-size="15" fill="#ff3b30">101</text>
+    <text x="372" y="164" font-size="10" letter-spacing="3" fill="#6e7681">THREAT LEVEL</text>
+    <text x="520" y="164" font-size="15" fill="#8a9a5b">friendly</text>
+    <text x="372" y="200" font-size="10" letter-spacing="3" fill="#6e7681">DIRECTIVE</text>
+    <text x="520" y="200" font-size="15" fill="#9aa0a6">I'll be back.</text>
+
+    <text x="792" y="92" font-size="10" letter-spacing="3" fill="#6e7681">SOURCE</text>
+    <g font-size="14" fill="#6e7681" xml:space="preserve">
+      <text x="792" y="128"> /\_/\   m30w.</text>
+      <text x="792" y="152">( o.o )  unit 101 · friendly</text>
+      <text x="792" y="176"> &gt; ^ &lt;   guarding the terminal.</text>
+    </g>
+  </g>
+</svg>
