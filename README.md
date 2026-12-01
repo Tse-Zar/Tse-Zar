@@ -19,13 +19,13 @@
 
 right now i'm building **[TRS](https://github.com/Tse-Zar/TRS)** — my own microkernel OS from scratch.
 
-## › unit 101
+## › c4t 101
 
 <div align="center">
   <img src="assets/cat.svg" width="100%" alt="Cyber-cat, model 101, threat level: friendly. Directive: I'll be back."/>
 </div>
 
 
-ts3zaR h3r3 << baby · [telegram](https://t.me/ts3zaR)
+ts3zaR h3r3 t00 << [telegram](https://t.me/ts3zaR)
 
 <img src="assets/footer.svg" width="100%" alt="no fate but what we make"/>
