@@ -32,7 +32,7 @@
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.03;0.055;0.93;1" dur="30s" repeatCount="indefinite"/>
       <text x="132" y="84" font-size="10" letter-spacing="2" fill="#6e7681">01</text>
       <text x="132" y="108" font-size="24" fill="#e8e6e1">C</text>
-      <text x="400" y="108" font-size="14" fill="#9aa0a6">mother tongue. kernels, drivers, bare metal.</text>
+      <text x="400" y="108" font-size="14" fill="#9aa0a6">mother tongue.</text>
     </g>
 
     <!-- 02 · C++ -->
@@ -50,7 +50,7 @@
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.09;0.115;0.93;1" dur="30s" repeatCount="indefinite"/>
       <text x="132" y="160" font-size="10" letter-spacing="2" fill="#6e7681">02</text>
       <text x="132" y="184" font-size="24" fill="#e8e6e1">C++</text>
-      <text x="400" y="184" font-size="14" fill="#9aa0a6">C that grew up: objects, RAII, templates.</text>
+      <text x="400" y="184" font-size="14" fill="#9aa0a6">Never use this lang, pls.</text>
     </g>
 
     <!-- 03 · C# -->
@@ -67,7 +67,7 @@
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.15;0.175;0.93;1" dur="30s" repeatCount="indefinite"/>
       <text x="132" y="236" font-size="10" letter-spacing="2" fill="#6e7681">03</text>
       <text x="132" y="260" font-size="24" fill="#e8e6e1">C#</text>
-      <text x="400" y="260" font-size="14" fill="#9aa0a6">where my games live.</text>
+      <text x="400" y="260" font-size="14" fill="#9aa0a6">Miniwindow apps</text>
     </g>
 
     <!-- 04 · Python -->
@@ -84,7 +84,7 @@
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.21;0.235;0.93;1" dur="30s" repeatCount="indefinite"/>
       <text x="132" y="312" font-size="10" letter-spacing="2" fill="#6e7681">04</text>
       <text x="132" y="336" font-size="24" fill="#e8e6e1">Python</text>
-      <text x="400" y="336" font-size="14" fill="#9aa0a6">glue, scripts, ideas at 3 a.m.</text>
+      <text x="400" y="336" font-size="14" fill="#9aa0a6">very very small srcipts for short time</text>
     </g>
 
     <!-- 05 · NASM -->
@@ -101,7 +101,7 @@
       <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.27;0.295;0.93;1" dur="30s" repeatCount="indefinite"/>
       <text x="132" y="388" font-size="10" letter-spacing="2" fill="#6e7681">05</text>
       <text x="132" y="412" font-size="24" fill="#e8e6e1">NASM</text>
-      <text x="400" y="412" font-size="14" fill="#9aa0a6">x86_64. the machine talks back.</text>
+      <text x="400" y="412" font-size="14" fill="#9aa0a6">x86_64 very niche language.</text>
     </g>
   </g>
 </svg>

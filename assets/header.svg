@@ -6,26 +6,161 @@
     <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#d4af37" stop-opacity="0"/><stop offset="0.5" stop-color="#d4af37" stop-opacity="0.8"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="hairG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0f2f5"/><stop offset="1" stop-color="#c3c9d1"/>
+    </linearGradient>
+    <linearGradient id="hairBackG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6dae0"/><stop offset="1" stop-color="#a7adb7"/>
+    </linearGradient>
+    <linearGradient id="skinG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e2cf"/><stop offset="1" stop-color="#eecfb4"/>
+    </linearGradient>
+    <linearGradient id="jacketG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262a30"/><stop offset="1" stop-color="#16181c"/>
+    </linearGradient>
+    <linearGradient id="bowG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6c766"/><stop offset="1" stop-color="#a8842a"/>
+    </linearGradient>
+    <radialGradient id="eyeG" cx="0.5" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#f7e3a1"/><stop offset="0.7" stop-color="#caa53d"/><stop offset="1" stop-color="#96742a"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.10"/><stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
   <rect width="1200" height="200" fill="url(#bg)"/>
 
   <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
     <rect x="64" y="58" width="6" height="6" fill="#d4af37"/>
-    <text x="82" y="66" font-size="11" letter-spacing="4" fill="#6e7681">SYSTEMS · SECURITY · CRAFT</text>
-    <text x="1136" y="66" text-anchor="end" font-size="11" letter-spacing="2" fill="#6e7681">SYSTEMS DEVELOPER</text>
+    <text x="82" y="66" font-size="11" letter-spacing="4" fill="#6e7681">SYSTEMS · SECURITY · MODERN</text>
+    <text x="1136" y="66" text-anchor="end" font-size="11" letter-spacing="2" fill="#6e7681">DEVELOPER</text>
 
     <text x="64" y="126" font-size="54" font-weight="600" letter-spacing="6" fill="#e8e6e1">TS3-Z4R</text>
     <rect x="64" y="146" width="280" height="1" fill="#262a30"/>
     <rect x="64" y="146" width="60" height="1" fill="url(#scan)" opacity="0.8">
       <animate attributeName="x" values="64;284;64" dur="9s" repeatCount="indefinite"/>
     </rect>
-    <text x="64" y="172" font-size="13" fill="#9aa0a6">microkernel systems · x86_64 · UEFI</text>
+    <text x="64" y="172" font-size="13" fill="#9aa0a6">better · better · better</text>
 
     <circle cx="1000" cy="168" r="3" fill="#8a9a5b">
       <animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/>
     </circle>
-    <text x="1136" y="172" text-anchor="end" font-size="12" fill="#9aa0a6">online · building</text>
+    <text x="1136" y="172" text-anchor="end" font-size="12" fill="#9aa0a6">&lt;^.^&gt;</text>
+  </g>
+
+  <!-- anime mascot · classic & cute -->
+  <g transform="translate(758,-2) scale(0.92)" aria-hidden="true">
+    <circle cx="110" cy="110" r="100" fill="url(#glowG)"/>
+
+    <!-- back hair, tilts with the head -->
+    <g transform="rotate(-5 110 152)">
+      <path d="M 110 26 C 72 28 48 58 50 96 C 51 128 46 158 38 184 Q 48 178 54 166 C 56 178 62 188 72 194 Q 78 184 80 174 C 84 186 94 194 106 196 Q 110 197 114 196 C 126 194 136 186 140 174 Q 142 184 148 194 C 158 188 164 178 166 166 Q 172 178 182 184 C 174 158 169 128 170 96 C 172 58 148 28 110 26 Z" fill="url(#hairBackG)"/>
+    </g>
+
+    <!-- neck -->
+    <path d="M 102 138 L 102 170 L 118 170 L 118 138 Q 110 148 102 138 Z" fill="#e3bd9e"/>
+
+    <!-- sailor uniform -->
+    <path d="M 40 230 C 44 196 66 172 96 166 L 102 160 Q 110 170 118 160 L 124 166 C 154 172 176 196 180 230 Z" fill="url(#jacketG)"/>
+    <path d="M 102 162 C 92 165 84 168 78 172 L 84 190 L 110 188 L 108 170 Q 104 167 102 162 Z" fill="#ece7dd"/>
+    <path d="M 118 162 C 128 165 136 168 142 172 L 136 190 L 110 188 L 112 170 Q 116 167 118 162 Z" fill="#ece7dd"/>
+    <path d="M 82 175 L 87 186 L 106 184" stroke="#d4af37" stroke-width="1.5" fill="none"/>
+    <path d="M 138 175 L 133 186 L 114 184" stroke="#d4af37" stroke-width="1.5" fill="none"/>
+    <path d="M 110 188 C 100 182 94 184 93 190 C 95 196 104 195 110 188 Z" fill="url(#bowG)"/>
+    <path d="M 110 188 C 120 182 126 184 127 190 C 125 196 116 195 110 188 Z" fill="url(#bowG)"/>
+    <path d="M 107 192 L 103 204 L 110 199 Z" fill="url(#bowG)"/>
+    <path d="M 113 192 L 117 204 L 110 199 Z" fill="url(#bowG)"/>
+    <circle cx="110" cy="189" r="3.5" fill="#b8912e"/>
+
+    <!-- head, gently tilted -->
+    <g transform="rotate(-5 110 152)">
+      <!-- face -->
+      <path d="M 70 92 C 70 118 82 138 102 146 Q 110 149 118 146 C 138 138 150 118 150 92 C 150 62 133 46 110 46 C 87 46 70 62 70 92 Z" fill="url(#skinG)"/>
+      <ellipse cx="78" cy="121" rx="7" ry="3.5" fill="#f0a08c" opacity="0.45"/>
+      <ellipse cx="142" cy="121" rx="7" ry="3.5" fill="#f0a08c" opacity="0.45"/>
+      <path d="M 73 118 L 76 124 M 78 117 L 81 123 M 83 116 L 86 122" stroke="#e8907c" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+      <path d="M 147 118 L 144 124 M 142 117 L 139 123 M 137 116 L 134 122" stroke="#e8907c" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+      <circle cx="110" cy="121" r="0.8" fill="#d9a988"/>
+      <path d="M 104 129 Q 110 138 116 129 Q 110 132 104 129 Z" fill="#9c4f47"/>
+
+      <!-- big sparkly eyes -->
+      <path d="M 79 100 Q 78 117 90 119 Q 102 117 101 100 Q 90 95 79 100 Z" fill="#fbf9f4"/>
+      <ellipse cx="90" cy="108.5" rx="8" ry="9.5" fill="url(#eyeG)"/>
+      <ellipse cx="90" cy="110" rx="3.4" ry="4.6" fill="#3a2c12"/>
+      <circle cx="86.5" cy="103.5" r="3" fill="#ffffff"/>
+      <circle cx="94" cy="113" r="1.6" fill="#ffffff" opacity="0.9"/>
+      <circle cx="85" cy="112" r="0.9" fill="#ffffff" opacity="0.7"/>
+      <path d="M 78 99 Q 90 91 102 99" stroke="#4a4038" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M 83 120 Q 90 123 97 120" stroke="#d9ab8e" stroke-width="1.2" fill="none" opacity="0.6"/>
+
+      <path d="M 119 100 Q 118 117 130 119 Q 142 117 141 100 Q 130 95 119 100 Z" fill="#fbf9f4"/>
+      <ellipse cx="130" cy="108.5" rx="8" ry="9.5" fill="url(#eyeG)"/>
+      <ellipse cx="130" cy="110" rx="3.4" ry="4.6" fill="#3a2c12"/>
+      <circle cx="126.5" cy="103.5" r="3" fill="#ffffff"/>
+      <circle cx="134" cy="113" r="1.6" fill="#ffffff" opacity="0.9"/>
+      <circle cx="125" cy="112" r="0.9" fill="#ffffff" opacity="0.7"/>
+      <path d="M 118 99 Q 130 91 142 99" stroke="#4a4038" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <path d="M 123 120 Q 130 123 137 120" stroke="#d9ab8e" stroke-width="1.2" fill="none" opacity="0.6"/>
+
+      <!-- blink -->
+      <rect x="77" y="99.5" width="26" height="0" fill="#f1d6be">
+        <animate attributeName="height" values="0;0;21.5;0" keyTimes="0;0.90;0.945;0.99" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="117" y="99.5" width="26" height="0" fill="#f1d6be">
+        <animate attributeName="height" values="0;0;21.5;0" keyTimes="0;0.90;0.945;0.99" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- soft scalloped bangs -->
+      <path d="M 70 92 C 68 56 88 40 110 40 C 132 40 152 56 150 92 Q 146 96 142 90 C 139 83 137 77 134 72 Q 130 88 124 92 C 121 84 119 77 116 70 Q 112 90 106 94 C 103 86 101 78 98 72 Q 94 88 88 92 C 85 85 81 80 76 78 Q 72 86 70 92 Z" fill="url(#hairG)"/>
+      <path d="M 96 48 C 94 60 94 72 92 84" stroke="#9aa0a6" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+      <path d="M 128 48 C 130 60 130 72 132 84" stroke="#9aa0a6" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+      <!-- gentle brows over the bangs, classic style -->
+      <path d="M 80 87 Q 90 83 100 86" stroke="#a89f94" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.85"/>
+      <path d="M 120 86 Q 130 83 140 87" stroke="#a89f94" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.85"/>
+
+      <!-- long front locks -->
+      <path d="M 70 80 C 60 106 64 140 52 172 C 48 184 44 194 40 202 L 58 192 C 68 178 72 150 74 124 C 76 110 78 96 80 88 Z" fill="url(#hairG)"/>
+      <path d="M 150 80 C 160 106 156 140 168 172 C 172 184 176 194 180 202 L 162 192 C 152 178 148 150 146 124 C 144 110 142 96 140 88 Z" fill="url(#hairG)"/>
+      <path d="M 66 100 C 62 130 62 156 56 180" stroke="#9aa0a6" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+      <path d="M 154 100 C 158 130 158 156 164 180" stroke="#9aa0a6" stroke-width="1" stroke-opacity="0.5" fill="none"/>
+
+      <!-- hair bow -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-2 140 52;2 140 52;-2 140 52" dur="6s" repeatCount="indefinite"/>
+        <path d="M 140 52 C 128 42 120 44 118 52 C 120 60 130 60 140 52 Z" fill="url(#bowG)" stroke="#a8842a" stroke-width="1"/>
+        <path d="M 140 52 C 152 40 162 42 164 50 C 162 60 150 60 140 52 Z" fill="url(#bowG)" stroke="#a8842a" stroke-width="1"/>
+        <path d="M 136 56 C 132 64 130 70 128 74 L 138 68 Z" fill="url(#bowG)"/>
+        <path d="M 144 56 C 148 62 150 68 152 72 L 142 68 Z" fill="url(#bowG)"/>
+        <rect x="136" y="48" width="8" height="8" rx="3" fill="#b8912e"/>
+        <circle cx="138.5" cy="50.5" r="1" fill="#f5d97e"/>
+      </g>
+
+      <!-- ahoge -->
+      <path d="M 106 32 C 96 16 112 4 128 10 C 116 8 106 16 112 30 Z" fill="#f0f2f5">
+        <animateTransform attributeName="transform" type="rotate" values="-4 110 32;4 110 32;-4 110 32" dur="4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- floating hearts -->
+    <g transform="translate(180,86) scale(0.8)">
+      <path d="M 0 3 C -1 1 -3 -1 -5 -1 C -8 -1 -9 2 -8 4 C -7 7 -3 9 0 12 C 3 9 7 7 8 4 C 9 2 8 -1 5 -1 C 3 -1 1 1 0 3 Z" fill="#d4af37" opacity="0.6">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0.25;0.6" dur="4.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(196,112) scale(0.55)">
+      <path d="M 0 3 C -1 1 -3 -1 -5 -1 C -8 -1 -9 2 -8 4 C -7 7 -3 9 0 12 C 3 9 7 7 8 4 C 9 2 8 -1 5 -1 C 3 -1 1 1 0 3 Z" fill="#d4af37" opacity="0.5">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5.2s" begin="1.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0.15;0.5" dur="5.2s" begin="1.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <g transform="translate(34,70) scale(0.5)">
+      <path d="M 0 3 C -1 1 -3 -1 -5 -1 C -8 -1 -9 2 -8 4 C -7 7 -3 9 0 12 C 3 9 7 7 8 4 C 9 2 8 -1 5 -1 C 3 -1 1 1 0 3 Z" fill="#d4af37" opacity="0.4">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="6s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.4;0.1;0.4" dur="6s" begin="0.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
   </g>
 
   <rect x="0" y="198" width="1200" height="1" fill="#23262b"/>
