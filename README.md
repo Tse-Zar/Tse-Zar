@@ -1,6 +1,6 @@
 <div align="center">
   <img src="assets/header.svg" width="100%" alt="TS3-Z4R — fr0m gam3s to syst3ms"/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3600&pause=1400&color=6E7681&center=true&vCenter=true&width=700&height=36&lines=b3 s00n;1%27ll+b3+b4ck." alt="tagline"/>
+  <img src="assets/tagline.svg" width="100%" alt="b3 s00n.."/>
 </div>
 
 <img src="assets/matrix.svg" width="100%" alt=""/>

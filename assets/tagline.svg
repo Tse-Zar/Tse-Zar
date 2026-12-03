@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" role="img" aria-label="b3 s00n. 1'll b3 b4ck. n0 fate but what we make.">
+  <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="15" letter-spacing="3" fill="#9aa0a6" text-anchor="middle">
+    <text x="600" y="28" opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.025;0.308;0.333;1" dur="12s" repeatCount="indefinite"/>b3 s00n.</text>
+    <text x="600" y="28" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.308;0.333;0.641;0.666;1" dur="12s" repeatCount="indefinite"/>1'll b3 b4ck.</text>
+    <text x="600" y="28" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.641;0.666;0.975;1" dur="12s" repeatCount="indefinite"/>n0 fate but what we make.</text>
+  </g>
+</svg>
